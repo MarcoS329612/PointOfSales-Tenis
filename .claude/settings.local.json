@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__serena__list_dir",
+      "Bash(pnpm tsc:*)",
+      "mcp__serena__find_file"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
